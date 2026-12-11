@@ -879,6 +879,11 @@
 "sha1": "a3d932b483f29d68af4f7cfdfa16d526c04ccee4",
 "size": 372749
 },
+"juramat/2026-11-26-NOIEMBRIE-ORA-1000.pdf": {
+"mtime": 1795536713,
+"sha1": "c2f609c6d40460ff1f2f97fa18e6c070c63f0f1e",
+"size": 393325
+},
 "juramat/2026-11-tabel-afisare-site-04.11.2026-ora-9.00.pdf": {
 "mtime": 1793796689,
 "sha1": "c08cc012a4e5390d8ed9bc76fb1c5a7ded306186",
@@ -898,5 +903,20 @@
 "mtime": 1794307083,
 "sha1": "7a8e0104b496bb30769c79675c987f6417e36f53",
 "size": 493185
+},
+"juramat/2026-11-tabel-afisare-site-24.11.2026-ora-14.00.pdf": {
+"mtime": 1795262409,
+"sha1": "79058695379d24147afaa4aa8028b62182aedd8c",
+"size": 450554
+},
+"juramat/2026-12-08-DECEMBRIE-ORA-1400.pdf": {
+"mtime": 1796724018,
+"sha1": "0e5025ef563a27a7589567707354629bea2df920",
+"size": 365832
+},
+"juramat/2026-12-09-DECEMBRIE-ORA-1000.pdf": {
+"mtime": 1796724017,
+"sha1": "7cc7122126213b4893c7c8a1ee8c322517ebcc5b",
+"size": 359748
 }
 }

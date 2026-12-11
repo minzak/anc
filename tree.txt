@@ -199,10 +199,14 @@
 │   ├── 2026-10-tabel-afisare-site-28.10.2026-ora-09.00.pdf
 │   ├── 2026-10-tabel-afisare-site-28.10.2026-ora-14.00.pdf
 │   ├── 2026-11-10-NOIEMBRIE-ORA-1400.pdf
+│   ├── 2026-11-26-NOIEMBRIE-ORA-1000.pdf
 │   ├── 2026-11-tabel-afisare-site-04.11.2026-ora-9.00.pdf
 │   ├── 2026-11-tabel-afisare-site-05.11.2026-ora-10.00.pdf
 │   ├── 2026-11-tabel-afisare-site-11.11.2026-ora-10.00.pdf
-│   └── 2026-11-tabel-afisare-site-12.11.2026-ora-10.00.pdf
+│   ├── 2026-11-tabel-afisare-site-12.11.2026-ora-10.00.pdf
+│   ├── 2026-11-tabel-afisare-site-24.11.2026-ora-14.00.pdf
+│   ├── 2026-12-08-DECEMBRIE-ORA-1400.pdf
+│   └── 2026-12-09-DECEMBRIE-ORA-1000.pdf
 ├── lib_db.sh
 ├── minori
 │   ├── 2020-11-Ordin-minori-nr-1822P-din-03-11-2020.pdf
@@ -2133,6 +2137,7 @@
 │   ├── 2023-11-O-2008-P-din-14-10-2024-art-11.pdf
 │   ├── 2023-11-O-2144-P-din-01.11.2024-art.-11.pdf
 │   ├── 2023-11-O-924-P-din-25.04.2024-art-11.pdf
+│   ├── 2023-11-Odin-3669-P-18.11.2026-art-11.pdf
 │   ├── 2023-11-OP-1033-din-11.06.2024-art-11.pdf
 │   ├── 2023-11-OP-1052-din-20.03.2025-art-11.pdf
 │   ├── 2023-11-OP-1189-din-25-07-2024-art-11.pdf
@@ -2566,6 +2571,7 @@
 │   ├── 2023-11-Ordin-3468P-03.11.2026-art.11.pdf
 │   ├── 2023-11-Ordin-3470P-04.11.2026-art-11.pdf
 │   ├── 2023-11-Ordin-3472P-05.11.2026-art-11.pdf
+│   ├── 2023-11-Ordin-3585P-13.11.2026-art-11.pdf
 │   ├── 2023-11-Ordin-3670P-13.10.2025-art-11.pdf
 │   ├── 2023-11-ordin-3671P-13.10.2025-art-11.pdf
 │   ├── 2023-11-Ordin-3696P-14.10.2025-art-11.pdf
@@ -2575,10 +2581,18 @@
 │   ├── 2023-11-ordin-3733P-15.10.2025-art-11.pdf
 │   ├── 2023-11-Ordin-3734P15.10.2025-art-11.pdf
 │   ├── 2023-11-Ordin-3807P-20.10.2025-art-11.pdf
+│   ├── 2023-11-Ordin-3813-P-24.11.2026-art-11.pdf
+│   ├── 2023-11-Ordin-3814P-24.11.2026-art-11.pdf
 │   ├── 2023-11-Ordin-3824P-20.10.2025-art-11.pdf
 │   ├── 2023-11-ordin-3825P-22.10.2025-art-11.pdf
 │   ├── 2023-11-Ordin-3829-P-22.10.2025-art-11.pdf
+│   ├── 2023-11-Ordin-3836-P-24.11.2026-art-11.pdf
+│   ├── 2023-11-Ordin-3837-P-25.11.2026-art-11.pdf
+│   ├── 2023-11-Ordin-3838P-25.11.2026-art-11.pdf
 │   ├── 2023-11-Ordin-384-P-22.02.2024.pdf
+│   ├── 2023-11-Ordin-3855-P-25.11.2026-art-11.pdf
+│   ├── 2023-11-Ordin-3857P-26.11.2026-art-11.pdf
+│   ├── 2023-11-Ordin-3858P-27.11.2026-art-11.pdf
 │   ├── 2023-11-ordin-386-din-23.02.2024-art-11.pdf
 │   ├── 2023-11-ordin-387-P-23.02.2024-art-11.pdf
 │   ├── 2023-11-Ordin-388-23-02-2024-art-11.pdf
@@ -2786,6 +2800,7 @@
 │   ├── 2023-11-Ordin-nr.957P-din-18.03.2026-art-11.pdf
 │   ├── 2023-11-Ordin-nr.-978P-din-17.03.2025.pdf
 │   ├── 2023-11-Ordinul-1136-din-05-07-2024-art-11.pdf
+│   ├── 2023-11-Orsdin-3584-P-13.11.2026-art-11.pdf
 │   ├── 2025-04-Ordin-nr.-1456-din-22.04.2025.pdf
 │   ├── 2025-04-Ordin-nr.-1458-din-23.04.2025.pdf
 │   ├── 2025-04-Ordin-nr.-1459-din-23.04.2025.pdf
@@ -3114,19 +3129,32 @@
 │   │   ├── Art-11-2024-update-08.10.2026.pdf
 │   │   ├── Art-11-2025-update-08.10.2026.pdf
 │   │   └── Art-11-2026-update-08.10.2026.pdf
-│   └── 2026-11-10
-│       ├── Art-11-2015-update-10.11.2026.pdf
-│       ├── Art-11-2016-update-10.11.2026.pdf
-│       ├── Art-11-2017-update-10.11.2026.pdf
-│       ├── Art-11-2018-update-10.11.2026.pdf
-│       ├── Art-11-2019-update-10.11.2026.pdf
-│       ├── Art-11-2020-update-10.11.2026.pdf
-│       ├── Art-11-2021-update-10.11.2026.pdf
-│       ├── Art-11-2022-update-10.11.2026.pdf
-│       ├── Art-11-2023-update-10.11.2026.pdf
-│       ├── Art-11-2024-update-10.11.2026.pdf
-│       ├── Art-11-2025-update-10.11.2026.pdf
-│       └── Art-11-2026-update-10.11.2026.pdf
+│   ├── 2026-11-10
+│   │   ├── Art-11-2015-update-10.11.2026.pdf
+│   │   ├── Art-11-2016-update-10.11.2026.pdf
+│   │   ├── Art-11-2017-update-10.11.2026.pdf
+│   │   ├── Art-11-2018-update-10.11.2026.pdf
+│   │   ├── Art-11-2019-update-10.11.2026.pdf
+│   │   ├── Art-11-2020-update-10.11.2026.pdf
+│   │   ├── Art-11-2021-update-10.11.2026.pdf
+│   │   ├── Art-11-2022-update-10.11.2026.pdf
+│   │   ├── Art-11-2023-update-10.11.2026.pdf
+│   │   ├── Art-11-2024-update-10.11.2026.pdf
+│   │   ├── Art-11-2025-update-10.11.2026.pdf
+│   │   └── Art-11-2026-update-10.11.2026.pdf
+│   └── 2026-12-11
+│       ├── Art-11-2015-update-10.12.2026.pdf
+│       ├── Art-11-2016-update-10.12.2026.pdf
+│       ├── Art-11-2017-update-10.12.2026.pdf
+│       ├── Art-11-2018-update-10.12.2026.pdf
+│       ├── Art-11-2019-update-10.12.2026.pdf
+│       ├── Art-11-2020-update-10.12.2026.pdf
+│       ├── Art-11-2021-update-10.12.2026.pdf
+│       ├── Art-11-2022-update-10.12.2026-1.pdf
+│       ├── Art-11-2023-update-10.12.2026.pdf
+│       ├── Art-11-2024-update-10.12.2026.pdf
+│       ├── Art-11-2025-update-10.12.2026.pdf
+│       └── Art-11-2026-update-10.12.2026.pdf
 ├── state
 │   ├── juramat.json
 │   ├── minori.json
@@ -3149,4 +3177,4 @@
 ├── update-stadiu_all.sh
 └── update-stadiu.sh
 
-37 directories, 3113 files
+38 directories, 3140 files

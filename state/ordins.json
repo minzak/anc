@@ -8524,6 +8524,11 @@
 "sha1": "41c7a27ec854d6310fadc6d12252f52ae4a3221e",
 "size": 232047
 },
+"ordins/2023-11-Odin-3669-P-18.11.2026-art-11.pdf": {
+"mtime": 1795536716,
+"sha1": "1d9d136903b9d7102f43bd75318d730981bb4ee7",
+"size": 491326
+},
 "ordins/2023-11-Ord.-2570P-28.07.2025-art-11.pdf": {
 "mtime": 1753700580,
 "sha1": "23f3db7d6d7f8946abd98e628bdfad8b168f0d97",
@@ -10174,6 +10179,11 @@
 "sha1": "66593875fbe93667c67cdaee32021cc042561ec2",
 "size": 440594
 },
+"ordins/2023-11-Ordin-3585P-13.11.2026-art-11.pdf": {
+"mtime": 1794852322,
+"sha1": "0bc57a24f0a52046a6c7f05a70c68adfbd5c7747",
+"size": 447871
+},
 "ordins/2023-11-Ordin-3670P-13.10.2025-art-11.pdf": {
 "mtime": 1760514360,
 "sha1": "2d78877dd5f4b01d121af9f09b53b73bf75d3d9f",
@@ -10199,6 +10209,16 @@
 "sha1": "fee0002d8bddf50eb25ebb7f9334866b670a779c",
 "size": 274679
 },
+"ordins/2023-11-Ordin-3813-P-24.11.2026-art-11.pdf": {
+"mtime": 1795536715,
+"sha1": "2faaba9317407d8acac05889cadfda145076ae50",
+"size": 469820
+},
+"ordins/2023-11-Ordin-3814P-24.11.2026-art-11.pdf": {
+"mtime": 1795536715,
+"sha1": "63eb785e9ae7034445218a54f6fce33838669009",
+"size": 435103
+},
 "ordins/2023-11-Ordin-3824P-20.10.2025-art-11.pdf": {
 "mtime": 1761119520,
 "sha1": "5a19d2769a8e0879cedd01691b663997661ba16c",
@@ -10209,10 +10229,40 @@
 "sha1": "534f22e9011201a2243c50a6e354304ebe61a3ab",
 "size": 317848
 },
+"ordins/2023-11-Ordin-3836-P-24.11.2026-art-11.pdf": {
+"mtime": 1795536715,
+"sha1": "9d13810d4924072e60ef10b33c237c912401870d",
+"size": 356014
+},
+"ordins/2023-11-Ordin-3837-P-25.11.2026-art-11.pdf": {
+"mtime": 1795636086,
+"sha1": "7a2c195c89de1e57438167c39dac5c6529f71085",
+"size": 437380
+},
+"ordins/2023-11-Ordin-3838P-25.11.2026-art-11.pdf": {
+"mtime": 1795636086,
+"sha1": "d84cbefd5ecdb9fd8a1c53a7e056dfbbe1cf10d0",
+"size": 436264
+},
 "ordins/2023-11-Ordin-384-P-22.02.2024.pdf": {
 "mtime": 1708684020,
 "sha1": "b29ff2d3fb3c0822118ed48c6757524d79613a5d",
 "size": 297396
+},
+"ordins/2023-11-Ordin-3855-P-25.11.2026-art-11.pdf": {
+"mtime": 1796753776,
+"sha1": "a2865652643401bfd15f5a0d2ee350545b4ec5cd",
+"size": 456252
+},
+"ordins/2023-11-Ordin-3857P-26.11.2026-art-11.pdf": {
+"mtime": 1795769237,
+"sha1": "8f7028d837bd16c7338fb51fffe7c8fb0403146b",
+"size": 448349
+},
+"ordins/2023-11-Ordin-3858P-27.11.2026-art-11.pdf": {
+"mtime": 1796753776,
+"sha1": "10b1e62a070ca6bf8b9e0197356ec241e5bb7507",
+"size": 460056
 },
 "ordins/2023-11-Ordin-388-23-02-2024-art-11.pdf": {
 "mtime": 1708691160,
@@ -11128,6 +11178,11 @@
 "mtime": 1720177980,
 "sha1": "1f34ab7ff551796e446cac6a6455c9cad8d48e34",
 "size": 205924
+},
+"ordins/2023-11-Orsdin-3584-P-13.11.2026-art-11.pdf": {
+"mtime": 1794852322,
+"sha1": "9e8684d8ddaa1937b94cbfd994e5afd98503d24b",
+"size": 368183
 },
 "ordins/2023-11-op-1983-11-10-2024-art-11.pdf": {
 "mtime": 1728893280,
