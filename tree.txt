@@ -2,6 +2,8 @@
 ├── CLAUDE.md
 ├── create_tables.sql
 ├── crt
+│   ├── all_cert.txt
+│   ├── cacert.pem.crt
 │   ├── cetatenie-just-ro_chain.pem
 │   ├── cetatenie-just-ro_g2.pem
 │   ├── cetatenie-just-ro.pem
@@ -2596,10 +2598,14 @@
 │   ├── 2023-11-ordin-386-din-23.02.2024-art-11.pdf
 │   ├── 2023-11-ordin-387-P-23.02.2024-art-11.pdf
 │   ├── 2023-11-Ordin-388-23-02-2024-art-11.pdf
+│   ├── 2023-11-Ordin-3912-P-04.12.2026-art-11.pdf
+│   ├── 2023-11-Ordin-3920-P-14.12.2026-art-11.pdf
 │   ├── 2023-11-Ordin-392P-din-29.01.2026-art-11.pdf
 │   ├── 2023-11-Ordin-393P-29.01.2026-art-11.pdf
 │   ├── 2023-11-Ordin-394P-29.01.2026-art-11.pdf
 │   ├── 2023-11-Ordin-3952P-24.10.2025-art-11pdf.pdf
+│   ├── 2023-11-Ordin-3980P-2026-art-11-22.12.2026.pdf
+│   ├── 2023-11-Ordin-3981P-2026-art-11-22.12.2026.pdf
 │   ├── 2023-11-ordin-4029P-28.10.2025-art.-11.pdf
 │   ├── 2023-11-Ordin-403-P-30.01.2026-art-11.pdf
 │   ├── 2023-11-Ordin-4065P-29.10.2025-art-11.pdf
@@ -2827,6 +2833,7 @@
 │   ├── 2026-06-Ordin-2050-P-din-16.06.2026-art11_Anonimizat.pdf
 │   ├── 2026-06-Ordin-nr.2037P-DIN-16.06.2026-Art.-11_Anonimizat.pdf
 │   ├── 2026-06-Ordin-nr.2062P-din-18.06.2026-art.11_Anonimizat.pdf
+│   ├── 2026-12-Ordin-3923P-18.12.2026-art-11.pdf
 │   └── Ordin-1097-P-2024-din-26-06-2024-Art-11-NPE.pdf
 ├── parse_juramat_all.py
 ├── parse_juramat_new.py
@@ -3142,7 +3149,7 @@
 │   │   ├── Art-11-2024-update-10.11.2026.pdf
 │   │   ├── Art-11-2025-update-10.11.2026.pdf
 │   │   └── Art-11-2026-update-10.11.2026.pdf
-│   └── 2026-12-11
+│   └── 2026-12-10
 │       ├── Art-11-2015-update-10.12.2026.pdf
 │       ├── Art-11-2016-update-10.12.2026.pdf
 │       ├── Art-11-2017-update-10.12.2026.pdf
@@ -3177,4 +3184,4 @@
 ├── update-stadiu_all.sh
 └── update-stadiu.sh
 
-38 directories, 3140 files
+38 directories, 3147 files
